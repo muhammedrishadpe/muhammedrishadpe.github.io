@@ -1,0 +1,21 @@
+# Search engines are welcome.
+User-agent: *
+Allow: /
+
+# No training of AI models with this page. This is a request: serious companies respect it.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: Diffbot
+User-agent: cohere-training-data-crawler
+Disallow: /$
+Disallow: /index.html
+Disallow: /assets/
+Disallow: /plates/
+Disallow: /projects/
+Disallow: /og.jpg
