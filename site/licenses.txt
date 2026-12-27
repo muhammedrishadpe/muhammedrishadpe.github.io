@@ -3,7 +3,7 @@ The parts below belong to others and keep their own licences.
 
 ------------------------------------------------------------------------
 
-Coastlines, rivers, outline of Germany: Natural Earth, public domain, https://www.naturalearthdata.com
+Coastlines, rivers, outline of Germany and of three of its states: Natural Earth, public domain, https://www.naturalearthdata.com
 Towns: GeoNames, CC BY 4.0, https://www.geonames.org
 City lights: Solar System Scope, based on NASA images, CC BY 4.0, https://www.solarsystemscope.com/textures
 Elevation: Mapzen Terrain Tiles, https://github.com/tilezen/joerd/blob/master/docs/attribution.md
