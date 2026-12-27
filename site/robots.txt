@@ -19,3 +19,4 @@ Disallow: /assets/
 Disallow: /plates/
 Disallow: /projects/
 Disallow: /og.jpg
+Disallow: /Lebenslauf-Muhammed-Rishad.pdf
